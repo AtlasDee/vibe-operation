@@ -1,0 +1,27 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# 本机会话配置
+.claude/
+
+# 参考资料与上游原件
+ref/
+Book/
+
+# 公开仓库只发布：技能源码（_src/）、.skill 安装包、README、对外日志（Public-log/）
+# 以下为内部资料，不公开：
+
+# 项目总览与协作约定（含内部项目信息）
+项目总览.md
+CLAUDE.md
+
+# 内部完整日志（不脱敏；对外用 Public-log/changelog.md）
+log/
+
+# 内部工具（打包与校验脚本里有敏感串清单）
+tools/
+
+# 跨会话进度文件
+progress/
